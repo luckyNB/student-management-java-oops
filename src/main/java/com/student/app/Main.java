@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("******************** Welcome to the Student Management Application! ******************** ");
 
-        Student student1 = new Student("Alice", 120, "S1001");
+        Student student1 = new Student("Alice$", 19, "S1");
         student1.enrollCourse("Mathematics");
         student1.enrollCourse("Physics");
 
